@@ -9,11 +9,12 @@ An interactive chatbot that answers common questions about mental health, includ
 
 ---
 
-## 🎬 Demo
+## 🖼️ Preview
 
 🤗 **[Try the chatbot live on Hugging Face Spaces](https://huggingface.co/spaces/winiieswee/Mental-Health-FAQ-Chatbot)**
 
-![Chatbot demo](images/demo.png)
+![Chatbot preview](Screenshot 2026-04-01 215752.png)
+![Chatbot preview](Screenshot 2026-04-01 215737.png)
 
 > The Space may take a minute to start if it has been idle.
 
@@ -93,7 +94,7 @@ The chatbot uses a **Mental Health FAQ dataset** (`Mental_Health_FAQ.csv`) with 
 
 Each question is automatically assigned to one of 10 categories:
 
-![Dataset analysis](images/dataset-analysis.png)
+![Dataset analysis](dataset-analysis.png)
 
 ## 🛠️ Tech Stack
 
@@ -116,7 +117,8 @@ ChatBot-Mental-Health-FAQ/
 ├── mental_health_chatbot_NLP.ipynb    # Step-by-step development notebook
 ├── Mental_Health_FAQ.csv              # FAQ dataset
 ├── requirements.txt                   # Python dependencies
-├── images/                            # README images
+├── preview.png                        # Chatbot preview screenshot
+├── dataset-analysis.png               # Dataset analysis chart
 └── README.md
 ```
 
