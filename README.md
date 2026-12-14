@@ -13,8 +13,9 @@ An interactive chatbot that answers common questions about mental health, includ
 
 🤗 **[Try the chatbot live on Hugging Face Spaces](https://huggingface.co/spaces/winiieswee/Mental-Health-FAQ-Chatbot)**
 
-![Chatbot preview](Screenshot 2026-04-01 215752.png)
-![Chatbot preview](Screenshot 2026-04-01 215737.png)
+![Chatbot preview 1](Screenshot%202026-04-01%20215752.png)
+
+![Chatbot preview 2](Screenshot%202026-04-01%20215737.png)
 
 > The Space may take a minute to start if it has been idle.
 
